@@ -1,0 +1,1 @@
+# doichisukmaniac.github.io
